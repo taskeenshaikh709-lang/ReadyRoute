@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender: #DCE2F5;
+  --color-periwinkle: #C9D3EE;
+  --color-offwhite: #F8F9FC;
+  --color-navy: #111827;
+  --color-muted: #64708A;
+  --color-healthcare: #3478E8;
+  --color-emergency: #E5484D;
+  --color-success: #16A36A;
+  --color-warning: #E9A23B;
+
+  --font-sans: "Manrope", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Soft Lavender Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 20px 50px -12px rgba(17, 24, 39, 0.08);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 30px -8px rgba(52, 120, 232, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
